@@ -1,3 +1,11 @@
+﻿# ⚠️ Archive Notice
+
+This repository has been **archived** and is no longer actively maintained.
+
+**Please use the successor project:** [cutwright-studio](https://github.com/altzotify-cell/cutwright-studio) — a better implementation for agent-driven video editing.
+
+---
+
 # Cutwright
 
 Agent control of a Desktop video-editing fork: perception first, editing second.
@@ -416,3 +424,4 @@ V2 blend losing its title in the preview while melt drew it, which is why the
 titles are track filters now, and why the `shotcut` check renders the file after
 the rewrite that caused it -- what the checks measure is melt rendering what
 Shotcut is left with, not melt rendering what this tool hoped it wrote.
+
